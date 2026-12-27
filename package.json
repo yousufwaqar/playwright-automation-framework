@@ -52,7 +52,7 @@
     "@commitlint/config-conventional": "^19.6.0",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.60.0",
-    "@types/node": "^25.9.2",
+    "@types/node": "^26.6.12",
     "allure-commandline": "^2.42.0",
     "allure-playwright": "^3.9.0",
     "c8": "^11.0.0",
